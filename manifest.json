@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "NitroSERP — Technical SEO & AI Visibility Inspector",
+  "short_name": "NitroSERP SEO",
+  "version": "1.0.0",
+  "description": "1-click Technical SEO & AI Search (GEO) inspector: SERP pixel widths, canonicals, hreflang, JSON-LD validator, RFC 9309 robots.txt AI bots & /llms.txt.",
+  "homepage_url": "https://www.nitroserp.com/tools/technical-seo-audit",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Inspect Technical SEO & AI Visibility with NitroSERP",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

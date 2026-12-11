@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NitroSERP SEO &amp; AI Inspector</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header class="hdr">
+    <div class="brand">
+      <img src="icons/icon48.png" alt="NitroSERP" width="24" height="24" class="logo-img" />
+      <span class="brand-name">Nitro<em>SERP</em></span>
+    </div>
+    <div id="score-pill" class="score-pill">Scanning…</div>
+  </header>
+
+  <div id="url-bar" class="url-bar">Reading active tab…</div>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="onpage" role="tab" aria-selected="true">On-Page &amp; SERP</button>
+    <button class="tab" data-tab="schema" role="tab" aria-selected="false">Schema &amp; E-E-A-T</button>
+    <button class="tab" data-tab="ai" role="tab" aria-selected="false">AI Crawlers &amp; llms.txt</button>
+  </nav>
+
+  <main id="content" class="content">
+    <section id="panel-onpage" class="panel active"></section>
+    <section id="panel-schema" class="panel"></section>
+    <section id="panel-ai" class="panel"></section>
+  </main>
+
+  <footer class="ftr">
+    <button id="btn-copy-md" type="button" class="btn btn-sec">Copy Markdown</button>
+    <a id="btn-full-report" href="https://www.nitroserp.com/tools/technical-seo-audit" target="_blank" rel="noopener noreferrer" class="btn btn-pri">
+      Open Full Report ↗
+    </a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
