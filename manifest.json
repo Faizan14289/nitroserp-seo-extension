@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "NitroSERP — Technical SEO & AI Visibility Inspector",
+  "name": "NitroSERP: Technical SEO & AI Visibility Inspector",
   "short_name": "NitroSERP",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "1-click Technical SEO & AI Visibility inspector: SERP pixels, canonicals, JSON-LD validator, RFC 9309 robots.txt & /llms.txt.",
   "homepage_url": "https://www.nitroserp.com/tools/technical-seo-audit",
   "permissions": ["activeTab", "scripting"],

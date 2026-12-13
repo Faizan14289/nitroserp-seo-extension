@@ -1,4 +1,4 @@
-// NitroSERP Manifest V3 Inspector — runs 100% locally on active tab (zero telemetry)
+// NitroSERP Manifest V3 Inspector - runs 100% locally on active tab (zero telemetry)
 
 const AI_BOTS = [
   { bot: "Googlebot", role: "Google Search" },
@@ -440,7 +440,7 @@ async function runInspector() {
 
   // Build Markdown Summary
   latestMarkdown = [
-    `## NitroSERP Technical SEO & AI Audit — ${dom.url}`,
+    `## NitroSERP Technical SEO & AI Audit: ${dom.url}`,
     `- **Score:** ${score}/100`,
     `- **Title:** ${dom.title || "Missing"} (${titlePx}px / ${dom.title.length} chars)`,
     `- **Meta Description:** ${dom.description.length} chars (${descPx}px)`,
